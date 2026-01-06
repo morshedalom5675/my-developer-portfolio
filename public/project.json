@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "CleanTrack",
+    "image": "https://i.ibb.co.com/wrcLkpqc/screencapture-cleantrack-assignment-web-app-2026-01-05-15-45-54.png",
+    "stack": ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
+    "description": "A community-platform for our society. It helps citizens report and track waste cleaning issues in their area.",
+    "liveLink": "https://cleantrack-assignment.web.app",
+    "githubLink": "https://github.com/morshedalom5675/assignment10-for-unknwon.git",
+    "challenges": "Implementing real-time status updates and managing complex role-based access for admins and users.",
+    "improvements": "I plan to add an AI-based waste categorization and a notification system for users."
+  },
+  {
+    "id": 2,
+    "name": "eTuitionBD",
+    "image": "https://i.ibb.co.com/nsSZZthK/screencapture-assignment11-for-tuition-web-app-2026-01-05-15-47-40.png",
+    "stack": ["React", "Firebase", "Node.js", "MongoDB"],
+    "description": "eTuitionBd is a comprehensive Tuition Management System connecting students with qualified tutors.",
+    "liveLink": "https://assignment11-for-tuition.web.app",
+    "githubLink": "https://github.com/morshedalom5675/assignment11-for-tutorBD.git",
+    "challenges": "Designing an efficient search filter for tutors based on location and subjects was a tough task.",
+    "improvements": "Adding a video calling feature for online classes and a feedback system for tutors."
+  },
+  {
+    "id": 3,
+    "name": "GameHUB",
+    "image": "https://i.ibb.co.com/b5m8rkvB/screencapture-assignment-9-gamehub-web-app-2026-01-05-15-44-15.png",
+    "stack": ["React", "Framer Motion", "Context API", "Firebase"],
+    "description": "A modern GameHub platform with user authentication, game listing, and highly interactive UI.",
+    "liveLink": "https://assignment-9-gamehub.web.app",
+    "githubLink": "https://github.com/morshedalom5675/assignment9-for-gaming-website.git",
+    "challenges": "Ensuring smooth animations without performance drops on low-end mobile devices.",
+    "improvements": "Adding a community forum and a ranking system for the top-rated games."
+  }
+]

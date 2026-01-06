@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Custom Theme Variables */
+@layer base {
+  :root {
+    --bg-soft: #f7f6f2; /* ছবির সেই হালকা অফ-হোয়াইট ব্যাকগ্রাউন্ড */
+    --text-main: #222222;
+    --text-muted: #6b7280;
+    --accent: #ff5722; /* লোগোর সেই কমলা রঙ */
+  }
+
+  body {
+    background-color: var(--bg-soft);
+    color: var(--text-main);
+    font-family: "Inter", sans-serif; /* ক্লিন ফন্টের জন্য */
+  }
+}
+
+/* ছবির পেছনের সেই জ্যামিতিক গ্রিড প্যাটার্ন */
+.hero-pattern {
+  background-image: linear-gradient(to right, #e5e7eb 1px, transparent 1px),
+    linear-gradient(to bottom, #e5e7eb 1px, transparent 1px);
+  background-size: 40px 40px; /* গ্রিডের সাইজ */
+  mask-image: radial-gradient(
+    circle at center,
+    black,
+    transparent 80%
+  ); /* চারপাশ হালকা ঝাপসা করার জন্য */
+}
+
+/* নেউমোরফিক শ্যাডো (Neumorphic Shadow) */
+.shadow-custom {
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.08);
+}
+
+/* রাউন্ডেড শেপগুলোর জন্য কাস্টম রেডিয়াস */
+.rounded-4xl {
+  border-radius: 2.5rem;
+}
