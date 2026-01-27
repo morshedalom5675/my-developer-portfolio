@@ -86,7 +86,7 @@ const Navbar = () => {
 
         <div className="navbar-end">
           <motion.a
-            href="/"
+            href="https://drive.google.com/file/d/1O18svolq_Q31KO2VZxbsJKhIloCeqX2e/view?usp=sharing"
             // download
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
